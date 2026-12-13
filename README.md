@@ -1,26 +1,32 @@
-# Evaluate Labs
+# Elevate Labs – Web Development Internship
 
-A collection of completed tasks for the Evaluate Labs internship.
-
-## Repository structure
-
-```text
-evaluate-labs/
-├── README.md
-└── Task-01-Responsive-Landing-Page/
-    ├── index.html
-    ├── style.css
-    └── README.md
-```
+This repository contains my tasks and projects completed during the Elevate Labs Web Development Internship.
 
 ## Tasks
 
-| Task | Project | Technologies |
-|---|---|---|
-| 01 | Responsive Landing Page | HTML5, CSS3 |
+### Task 01 – Responsive Landing Page
+- Created using HTML5 and CSS3.
+- Responsive design for desktop, tablet, and mobile screens.
+- Includes a navigation bar, hero section, features, and footer.
 
-Open each task folder's README for setup and run instructions.
+## Technologies Used
+- HTML5
+- CSS3
+- Visual Studio Code
+- Git and GitHub
 
-## Technology policy
+## Project Structure
 
-Projects in this repository use only the programming languages and technologies specified in their respective task instructions. Task 01 uses HTML and CSS only; it does not require JavaScript, a framework, or a build tool.
+```text
+Elevate-Labs/
+│
+├── Task-01-Responsive-Landing-Page/
+│   ├── index.html
+│   ├── style.css
+│   └── README.md
+│
+└── README.md
+```
+
+## Author
+Web Development Internship – Task Submissions
